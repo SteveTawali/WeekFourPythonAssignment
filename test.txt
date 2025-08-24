@@ -1,0 +1,5 @@
+Hello World!
+This is a simple test file.
+It has multiple lines.
+Python file handling is easy!
+End of file.
